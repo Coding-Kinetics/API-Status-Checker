@@ -2,6 +2,9 @@
 
 A modern Android application built with Jetpack Compose, Kotlin Coroutines, and MVVM architecture to check API statuses in real time.
 
+<video src="https://github.com/user-attachments/assets/d0b349f1-a4fe-4374-b3c6-c77ad4b70a37" controls="controls" style="max-width: 500px;">
+</video>
+
 ## 1. Architectural Overview
 
 The project adheres to official Android architecture guidelines (MVVM - Model-View-ViewModel with Unidirectional Data Flow) combined with a fully declarative Jetpack Compose UI.
